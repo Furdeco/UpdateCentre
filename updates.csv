@@ -296,15 +296,14 @@ Michael.Towers@thenurserystore.com"
  Business Address: Check the business timings on Google before accepting the order.
  Business Open: If the order falls within the business's operating hours, accept it directly without calling.
  Business Closed or Timings Unavailable: If the business timings cannot be verified on Google, but the order falls within the expected operating hours, accept the order directly."
-2026-12-02 00:00:00,Abhinav Singh,"Update: Assisting delivery crews with directions and detours
-","Hi Team,
+2026-12-02 00:00:00,Abhinav Singh,Update: Assisting delivery crews with directions and detours,"Hi Team,
 
 We've had feedback from the client that delivery crews are being sent to the UK CS team for directions and detours too quickly. Going forward, please help the crew directly first.
 
 What to do when a crew asks for directions or a detour:
 Check the address on Google Maps and guide the crew from there.
 Use what3words as well, especially where the address is unclear.
-Only if you have checked all available mapping tools and still can't help, escalate to the UK CS team.                                                                                                                                                                                                            
+Only if you have checked all available mapping tools and still can't help, escalate to the UK CS team. 
 
 Things to keep in mind:
 New builds: Addresses for newly built areas or properties sometimes don't appear on Google Maps, or only show outdated Street View (for example, consignment F54127326838). In these cases, try what3words and any other tools available before escalating.
